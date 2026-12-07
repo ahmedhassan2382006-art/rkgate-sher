@@ -3,8 +3,8 @@
  "description": "مكتبة عربية: الشعر والدواوين - نصوص UTF-8",
  "generated": "2026-12-07",
  "source": "نصوص عربية بصيغة UTF-8 من archive.org (نسخ OCR لطبعات قبل 1930 في الغالب)، ومجموعة OpenITI (مشروع KITAB)، وويكي مصدر، ومشروع Constitute للدستابات. تجميع: مكتبة أبو، دفعة 7 ديسمبر 2026.",
- "total_books": 3911,
- "total_bytes": 1459035351,
+ "total_books": 3926,
+ "total_bytes": 1470256926,
  "layout": "مستويين: مجلد لكل حرف لاتيني (a-z) فيه الكتب اللي اسم ملفها اللاتيني يبدأ بالحرف ده بعد شيل البادئة al-. الكتب اللي اسمها مش لاتيني تتجمع في مجلد _. اسم الملف: slug لاتيني من العنوان + رقم الكتاب الفريد (5 أرقام) يمنع أي تصادم. العنوان والمؤلف بالعربي كاملين في index.json.",
  "quality_note": "مؤشر جودة القراءة (0-1) مقتبس من فحص OCR في المصدر؛ كل الكتب التي لها مؤشر أقل من 0.5. الكتب بدون مؤشر نصوص كاملة من OpenITI أو ويكي مصدر أو نصوص رسمية.",
  "books_with_quality_index": 0,
@@ -12,8 +12,8 @@
  "sections": [
   {
    "name": "_",
-   "books": 171,
-   "bytes": 110212802,
+   "books": 173,
+   "bytes": 111659463,
    "files": [
     {
      "title": "0 0",
@@ -386,6 +386,30 @@
      "section": "الشعر",
      "collection": "arabic-library-part12",
      "path": "_/01-17415.txt"
+    },
+    {
+     "title": "0235 مختارات من ديوان شمس الددين تبريزي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 337196,
+     "bytes": 576254,
+     "section": "sher",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/0235-mkhtarat-mn-dywan-shms-alddyn-tbryzy-34628.txt"
+    },
+    {
+     "title": "04 66177",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 504305,
+     "bytes": 870407,
+     "section": "sher",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/04-66177-38326.txt"
     },
     {
      "title": "0400",
@@ -2071,8 +2095,8 @@
   },
   {
    "name": "a",
-   "books": 309,
-   "bytes": 118255408,
+   "books": 311,
+   "bytes": 119199788,
    "files": [
     {
      "title": "ا 0",
@@ -3909,6 +3933,30 @@
      "section": "الشعر",
      "collection": "archive-ar-pd-part4",
      "path": "a/al-aalm-alisrayly-1921-05896.txt"
+    },
+    {
+     "title": "الأعمال الشعرية الكاملة علي جعفر العلاق",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 79847,
+     "bytes": 134350,
+     "section": "sher",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/al-aamal-alsharya-alkamla-aly-jafr-alalaq-39541.txt"
+    },
+    {
+     "title": "الأعمال الشعرية الكاملة محمد مهدي الجواهري شاعر الرفض والإباء",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 463912,
+     "bytes": 810030,
+     "section": "sher",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/al-aamal-alsharya-alkamla-mhmd-mhdy-aljwahry-shaar-alrfd-wal-34625.txt"
     },
     {
      "title": "الاب فى القرن الفالت المجري",
@@ -6616,8 +6664,8 @@
   },
   {
    "name": "d",
-   "books": 663,
-   "bytes": 190405457,
+   "books": 665,
+   "bytes": 192730732,
    "files": [
     {
      "title": "الداء والدواء مجموعة مقالات اجتماعية كتبت فى اوقات مختلفة",
@@ -10626,6 +10674,30 @@
      "section": "الشعر",
      "collection": "wikisource-ar-law-math-diwans",
      "path": "d/dywan-alsmwal-15588.txt"
+    },
+    {
+     "title": "ديوان السري الرفاء_01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 508230,
+     "bytes": 876239,
+     "section": "sher",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "d/dywan-alsry-alrfa-01-34624.txt"
+    },
+    {
+     "title": "ديوان السري الرفاء 02",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 875610,
+     "bytes": 1449036,
+     "section": "sher",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "d/dywan-alsry-alrfa-02-35652.txt"
     },
     {
      "title": "ديوان السري الرفاء",
@@ -15872,8 +15944,8 @@
   },
   {
    "name": "h",
-   "books": 145,
-   "bytes": 57133814,
+   "books": 147,
+   "bytes": 57443080,
    "files": [
     {
      "title": "الحأقوققف",
@@ -15934,6 +16006,18 @@
      "section": "الشعر",
      "collection": "openiti-rest-part5",
      "path": "h/al-hnyn-ala-alawtan-12890.txt"
+    },
+    {
+     "title": "الحواشي البهية على شرح الهدهدي للسنوسية (8 نسخ خطية)",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 100555,
+     "bytes": 176020,
+     "section": "sher",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "h/al-hwashy-albhya-ala-shrh-alhdhdy-llsnwsya-8-nskh-khtya-37072.txt"
     },
     {
      "title": "الحيوان والانسان وهى خاتمة وزبدة رسائل اخوان الصفا",
@@ -16066,6 +16150,18 @@
      "section": "الشعر",
      "collection": "archive-ar-pd-part4",
      "path": "h/hashya-abrahym-albyjwra-ala-mtn-albrda-aba-abd-all-bwsyra-06014.txt"
+    },
+    {
+     "title": "حاشية الدسوقي على شرح الكبرى للسنوسي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 77680,
+     "bytes": 133246,
+     "section": "sher",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "h/hashya-aldswqy-ala-shrh-alkbra-llsnwsy-39650.txt"
     },
     {
      "title": "حاشية سليمان الجمل على القصيدة الهمزية للامام محمد حة اله",
@@ -23155,8 +23251,8 @@
   },
   {
    "name": "m",
-   "books": 1354,
-   "bytes": 293890400,
+   "books": 1357,
+   "bytes": 297347676,
    "files": [
     {
      "title": "المعلم بطرس البستانى درس و منتخبات",
@@ -23459,6 +23555,18 @@
      "path": "m/al-mqdma-llalama-abn-khldwn-mn-ktab-alabr-wdywan-almbtda-wal-05950.txt"
     },
     {
+     "title": "المقتدي بشرح الهدهدي على السنوسية (6 نسخ خطية)",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 590499,
+     "bytes": 1049143,
+     "section": "sher",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-mqtdy-bshrh-alhdhdy-ala-alsnwsya-6-nskh-khtya-37073.txt"
+    },
+    {
      "title": "المقتطفات فى الادب والفلسفة والاجتماع والحكم والنوادر والامثال",
      "author": "زيدان، حبيب",
      "year": "1927",
@@ -23589,6 +23697,18 @@
      "section": "الشعر",
      "collection": "openiti-rest-part5",
      "path": "m/al-mwazna-byn-shar-aby-tmam-w-albhtry-12900.txt"
+    },
+    {
+     "title": "الموازنة بين شعر أبي تمام والبحتري - الآمدي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 623101,
+     "bytes": 1061388,
+     "section": "sher",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-mwazna-byn-shar-aby-tmam-walbhtry-alamdy-34626.txt"
     },
     {
      "title": "م",
@@ -39395,6 +39515,18 @@
      "path": "m/mwja-kwthra-shrh-qsyda-hmyra-03650.txt"
     },
     {
+     "title": "موسوعة الشعر العربي - ايليا حاوي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 785168,
+     "bytes": 1346745,
+     "section": "sher",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mwswaa-alshar-alarby-aylya-hawy-34627.txt"
+    },
+    {
      "title": "مزين برسوم بعض الاظر الهمة ودسوم",
      "author": "بمض‌الأعلام وال حياء",
      "year": "",
@@ -40998,8 +41130,8 @@
   },
   {
    "name": "r",
-   "books": 156,
-   "bytes": 60311672,
+   "books": 158,
+   "bytes": 61822937,
    "files": [
     {
      "title": "الک ر",
@@ -42070,6 +42202,18 @@
      "path": "r/rsal-msrya-frnsya-06136.txt"
     },
     {
+     "title": "رسائل نادرة في علم الكلام والتصوف والعرفان - ملا محمد باقر البالكي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 794861,
+     "bytes": 1416455,
+     "section": "sher",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "r/rsal-nadra-fy-alm-alklam-waltswf-walarfan-mla-mhmd-baqr-alba-37071.txt"
+    },
+    {
      "title": "رسالة عبد الله بن اسماعيل الهاشمى الى عبد المسي ام و",
      "author": "الهاشمى، عبد الله اسماعيل",
      "year": "1912",
@@ -42872,6 +43016,18 @@
      "section": "الشعر",
      "collection": "archive-ar-pd-part4",
      "path": "r/ryad-aladb-fa-mratha-shwaar-alarb-06165.txt"
+    },
+    {
+     "title": "ريحانة المنتهي والمبتدي على شرح الهدهدي على أم البراهين (3 نسخ خطية)",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 54573,
+     "bytes": 94810,
+     "section": "sher",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "r/ryhana-almnthy-walmbtdy-ala-shrh-alhdhdy-ala-am-albrahyn-3-n-37075.txt"
     }
    ]
   },
@@ -44216,8 +44372,8 @@
   },
   {
    "name": "t",
-   "books": 111,
-   "bytes": 60901048,
+   "books": 113,
+   "bytes": 62128500,
    "files": [
     {
      "title": "الت ليلةرليلة",
@@ -44650,6 +44806,18 @@
      "section": "الشعر",
      "collection": "archive-ar-pd-part4",
      "path": "t/tarykh-aladab-alarbya-mn-nshatha-ala-ayamna-05985.txt"
+    },
+    {
+     "title": "تأسيس التقديس في الكلام فخر الدين الرازي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 80741,
+     "bytes": 131328,
+     "section": "sher",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tasys-altqdys-fy-alklam-fkhr-aldyn-alrazy-39649.txt"
     },
     {
      "title": "طاول بهمتك الزمان وحيدا",
@@ -45262,6 +45430,18 @@
      "section": "الشعر",
      "collection": "أجزاء المكتبة 16-19",
      "path": "t/tlka-29681.txt"
+    },
+    {
+     "title": "تلخيص التجريد لعمدة المريد شرح جوهرة التوحيد (الشرح المتوسط على الجوهرة للناظم) ",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 644077,
+     "bytes": 1096124,
+     "section": "sher",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tlkhys-altjryd-lamda-almryd-shrh-jwhra-altwhyd-alshrh-almtws-37074.txt"
     },
     {
      "title": "تمني العلى سهل ومنهجها وعر",
